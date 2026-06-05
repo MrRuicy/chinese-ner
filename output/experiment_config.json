@@ -1,0 +1,17 @@
+{
+  "model": "bert-base-chinese",
+  "max_len": 128,
+  "batch_size": 32,
+  "epochs": 5,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "start_time": "2026-06-05 06:07:30",
+  "end_time": "2026-06-05 06:32:22",
+  "device": "cuda",
+  "test_accuracy": 0.993618485042583,
+  "test_macro_f1": 0.970573049943613,
+  "test_weighted_f1": 0.993635405421697
+}
